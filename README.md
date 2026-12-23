@@ -5,7 +5,7 @@
 
 ##Fixing passwork policy
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/59a3f6e3-003b-4f92-b2dd-ee04499f0314" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/59a3f6e3-003b-4f92-b2dd-ee04499f0314" />
 
 
 
