@@ -25,6 +25,7 @@ the rest.
 (before / after)
 
 ##Before fixing 
+
 <img width="831" height="553" alt="image" src="https://github.com/user-attachments/assets/3705a2b0-a2a2-43ec-be6a-2ee794d91f6a" />
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/12d0f1ce-1650-44fb-ad34-dc96d828e6cf" />
 
