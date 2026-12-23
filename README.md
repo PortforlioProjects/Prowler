@@ -36,7 +36,7 @@ the rest.
 
 ##Scanning after fixes
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/76ebae60-5adc-48b9-9b51-c1283ddc7d69" />
+<img width="802" height="518" alt="image" src="https://github.com/user-attachments/assets/11035138-68d6-409b-85fc-556cc96d6f09" />
 
 IAM fixes alone
 
