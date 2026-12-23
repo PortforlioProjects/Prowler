@@ -6,7 +6,7 @@ the rest.
 
 ## Results
 - Before: 23 failed / 58 passed
-- After: [X] failed / [Y] passed
+- After: 14 failed / 80 passed
 
 ## What I fixed
 - IAM password policy: length 14, complexity, 90-day expiry, reuse 24
@@ -35,4 +35,7 @@ the rest.
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/5471d8c5-2802-4b22-ab37-627e424ebcfc" />
 
 ##Scanning after fixes
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/76ebae60-5adc-48b9-9b51-c1283ddc7d69" />
+
+IAM fixes alone 
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/84e4fd0a-0077-4312-8ef9-1efb610aa47e" />
